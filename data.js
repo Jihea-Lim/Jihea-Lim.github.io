@@ -30,7 +30,7 @@ const publications = [
   {
     title: "Asynchronous Distributed Learning and Control Architecture for Real-Time Reinforcement Learning-Based Active Noise Control",
     authors: "<b>Jihea Lim</b>, Gwanggil Jeon",
-    venue: "International Journal of Ad Hoc and Ubiquitous Computing (Under Review)",
+    venue: "International Journal of Ad Hoc and Ubiquitous Computing (Submitted)",
     links: [],
     isNew: false,
     isPreprint: false,
@@ -53,7 +53,7 @@ const publications = [
   {
     title: "A Feasibility Study of Deep Reinforcement Learning for Current Ripple Reduction in a Motor Drive System of an Electric Vehicle",
     authors: "Jeongwoo Kim, <b>Jihea Lim</b>, Yohan Cho, Young-Sup Lee",
-    venue: "Expert Systems (Under Review)",
+    venue: "Expert Systems (Accepted)",
     links: [],
     isNew: false,
     isPreprint: false,
